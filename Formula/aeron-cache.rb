@@ -1,8 +1,8 @@
 class AeronCache < Formula
   desc "Aeron Cache Monolith, UI, and MCP"
   homepage "https://github.com/bhf/aeron-cache"
-  url "https://github.com/bhf/aeron-cache/releases/download/v0.0.52-SNAPSHOT/cache-monolith-v0.0.52-SNAPSHOT.tar.gz"
-  sha256 "9cc65f730b89af717db1d5557dfef3659b9a6443c3bf78493f707511ee45e448"
+  url "https://github.com/bhf/aeron-cache/releases/download/v0.0.53-SNAPSHOT/cache-monolith-v0.0.53-SNAPSHOT.tar.gz"
+  sha256 "1c2fa1310d40c61e899c34db40b37217c77bb63815de7f3cc5418f94a3b0e621"
   license "Apache-2.0"
 
   depends_on "openjdk"
